@@ -7,7 +7,7 @@ packages:
   # Include all of the core configuration
   # core: !include tagtuner-D1-custom1.yaml
   core: 
-    url: https://github.com/luka6000/TagTuner
+    url: https://github.com/rchl/TagTuner
     files: tagtuner-D1-custom1.yaml
     ref: main
     refresh: 0d
@@ -25,8 +25,8 @@ esphome:
 
 # This should point to the public location of this yaml file.
 dashboard_import:
-  package_import_url: github://luka6000/TagTuner/tagtuner-D1-custom1.yaml@main
-  import_full_config: false
+  package_import_url: github://rchl/TagTuner/tagtuner-D1-custom1.factory.yaml@main
+  import_full_config: true
 
 # Sets up the improv via serial client for Wi-Fi provisioning
 improv_serial:
